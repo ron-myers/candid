@@ -24,6 +24,7 @@ export const EVENTS = {
   LINKEDIN_CLICK: 'linkedin_click',
   FRITTER_FACTORY_CLICK: 'fritter_factory_click',
   ACT_MORE_HUMAN_CLICK: 'act_more_human_click',
+  PEPPER_ME_CLICK: 'pepper_me_click',
   PRIVACY_CLICK: 'privacy_click',
 
   // Code interactions

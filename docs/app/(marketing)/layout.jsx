@@ -165,6 +165,15 @@ export default function MarketingLayout({ children }) {
           </a>
           {' · '}
           <a
+            href="https://www.pepperme.dev"
+            target="_blank"
+            rel="noopener"
+            onClick={() => trackEvent(EVENTS.PEPPER_ME_CLICK)}
+          >
+            Pepper Me Skill
+          </a>
+          {' · '}
+          <a
             href="https://www.linkedin.com/company/fritter-factory/"
             target="_blank"
             rel="noopener noreferrer"
